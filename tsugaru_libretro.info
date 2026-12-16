@@ -1,12 +1,40 @@
-display_name = "Tsugaru"
+# Software Information - Information about the core software itself
+display_name = "Fujitsu - FM Towns (Tsugaru)"
+categories = "Emulator"
+authors = "CaptainYS (Soji Yamakawa), Ca-h9j9n"
 corename = "Tsugaru"
-supported_extensions = "cue|iso|mds|bin|chd|d77|d88|hdm|h0|icm|tsu"
+supported_extensions = "cue|iso|mds|ccd|bin|chd|d77|d88|hdm|h0|icm|tsu"
+license = "BSD-3-Clause"
+display_version = "1.0.0"
+
+# Hardware Information - Information about the hardware the core supports (when applicable)
+manufacturer = "Fujitsu"
 systemname = "FM TOWNS"
 systemid = "fmtowns"
-manufacturer = "Fujitsu"
-categories = "Emulator"
-license = "BSD-3-Clause"
-authors = "CaptainYS (Soji Yamakawa), Ca-h9j9n"
-display_version = "1.0.0"
+
+# Libretro Features - The libretro API features the core supports. Useful for sorting cores
 savestate = "false"
 supports_no_game = "false"
+database = "Fujitsu - FM Towns"
+disk_control = "true"
+
+# BIOS / Firmware
+firmware_count = 6
+firmware0_desc = "FMT_SYS.ROM"
+firmware0_path = "fmtowns/FMT_SYS.ROM"
+firmware0_opt = "true"
+firmware1_desc = "FMT_DOS.ROM"
+firmware1_path = "fmtowns/FMT_DOS.ROM"
+firmware1_opt = "true"
+firmware2_desc = "FMT_FNT.ROM"
+firmware2_path = "fmtowns/FMT_FNT.ROM"
+firmware2_opt = "true"
+firmware3_desc = "FMT_DIC.ROM"
+firmware3_path = "fmtowns/FMT_DIC.ROM"
+firmware3_opt = "true"
+firmware4_desc = "FMT_F20.ROM"
+firmware4_path = "fmtowns/FMT_F20.ROM"
+firmware4_opt = "true"
+firmware5_desc = "FMT_ALL.ROM"
+firmware5_path = "fmtowns/FMT_ALL.ROM"
+firmware5_opt = "true"
